@@ -23,7 +23,7 @@ A menu-driven Student Record Management System developed in C using a Singly Lin
 ## Project Files
 - `stud_main.c` - Main menu and program execution
 - `stud_add.c` - Add student records
-- `stud_del.c` - Delete student records
+- `stud_del.c` - Delete student records.
 - `stud_mod.c` - Modify student records
 - `stud_show.c` - Display records
 - `stud_sort.c` - Sort records
